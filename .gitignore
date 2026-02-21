@@ -1,1 +1,15 @@
-node_modules
+# Libraries (The heaviest folder)
+node_modules/
+
+# Build output (Vercel creates this itself)
+dist/
+dist-ssr/
+*.local
+
+# Secret keys (If you add them later)
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
